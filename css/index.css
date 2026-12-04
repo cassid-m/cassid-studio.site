@@ -303,6 +303,14 @@ body::before {
     z-index: 1;
   }
 
+  .text-tag {
+    font-size: 12px;
+  }
+
+  .text-position {
+    font-size: 10px;
+  }
+
   .sp-menu-btn {
     position: fixed;
     top: 20px;
