@@ -473,7 +473,7 @@ body::before {
     display: inline-block;
     width: 400px;
     height: 680px;
-    margin-left: 80px;
+    margin-left: 40px;
     z-index: 0;
   }
 
