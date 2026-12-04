@@ -177,11 +177,12 @@ body::before {
 }
 
 .dot-border {
-  display: block;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
   width: 800px;
   margin: 10px auto;
-  align-items: start;
-  border: #3a3a3a dotted 1px;
+  border: #b9b9b9 dotted 1px;
 }
 
 /* ==========================================
