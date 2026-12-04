@@ -18,7 +18,7 @@ body::before {
   left: 0;
   width: 100%;
   height: 100vh;
-  background-image: url("./img/top/back-img.png");
+  background-image: url("../img/top/back-img.png");
   background-size: 5%;
   background-position: center;
   background-repeat: repeat;
