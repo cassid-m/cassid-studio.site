@@ -178,8 +178,8 @@ body::before {
 
 .dot-border {
   display: inline-flex;
-  align-items: flex-start;
-  justify-content: flex-start;
+  align-items: start;
+  justify-content: start;
   width: 800px;
   right: 0;
   margin: 10px auto;
