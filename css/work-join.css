@@ -177,7 +177,7 @@ body::before {
 }
 
 .dot-border {
-  display: inline-flex;
+  display: inline-block;
   align-items: right;
   width: 800px;
   right: 0;
