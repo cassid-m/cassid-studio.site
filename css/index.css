@@ -404,7 +404,7 @@ body::before {
     4. MENUが開いた時（is-active付与時）全画面表示
   ------------------------------------------ */
   .fv-nav.is-active {
-    position: fixed !important;
+    position: static;
     top: 0 !important;
     left: 0 !important;
     width: 100vw !important;
